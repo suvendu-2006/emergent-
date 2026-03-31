@@ -1,0 +1,84 @@
+{
+  "theme": "dark",
+  "archetype": "5",
+  "archetype_name": "Jewel & Luxury with Performance Pro accents",
+  "colors": {
+    "background": "#050505",
+    "surface": "#0A0A0A",
+    "surface_elevated": "#111111",
+    "primary": "#FF2800",
+    "primary_hover": "#D12000",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#A3A3A3",
+    "border": "rgba(255, 255, 255, 0.1)",
+    "border_highlight": "rgba(255, 40, 0, 0.3)"
+  },
+  "typography": {
+    "headings": "Cabinet Grotesk",
+    "body": "Manrope",
+    "weights": {
+      "headings": "font-black",
+      "body": "font-normal",
+      "labels": "font-semibold tracking-[0.2em] uppercase"
+    },
+    "scales": {
+      "h1": "text-5xl sm:text-6xl md:text-7xl tracking-tighter leading-none",
+      "h2": "text-4xl sm:text-5xl tracking-tight",
+      "h3": "text-2xl sm:text-3xl",
+      "body": "text-base leading-relaxed text-[#A3A3A3]"
+    }
+  },
+  "layout": {
+    "spacing_scale": "generous",
+    "grid_strategy": "Tetris Mode A",
+    "border_radius": "rounded-none",
+    "container_padding": "px-6 md:px-12 lg:px-24 py-20 lg:py-32"
+  },
+  "surfaces": {
+    "hero_overlay": "bg-gradient-to-t from-[#050505] via-[#050505]/60 to-transparent",
+    "glass_header": "bg-[#050505]/80 backdrop-blur-2xl border-b border-white/10",
+    "cards": "bg-[#0A0A0A] border border-white/10 hover:border-[#FF2800]/50 transition-colors duration-500",
+    "card_padding": "p-8 md:p-12"
+  },
+  "media": {
+    "hero_background": {
+      "url": "https://images.pexels.com/photos/18545023/pexels-photo-18545023.jpeg",
+      "description": "Dynamic abstract scene with red neon lights and geometric patterns, conveying futuristic and technological themes"
+    },
+    "features": [
+      {
+        "url": "https://images.pexels.com/photos/17370583/pexels-photo-17370583.jpeg",
+        "description": "Artistic close-up of a carbon fiber vehicle surface showcasing texture and sleek design"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1625685554501-2826cbcf0529",
+        "description": "red and white light streaks"
+      }
+    ],
+    "testimonials": [
+      {
+        "url": "https://images.unsplash.com/photo-1764545973653-94c40d993495",
+        "description": "A smiling man with arms crossed against black background"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5349053/pexels-photo-5349053.jpeg",
+        "description": "Professional portrait of a young man in black attire against a dark background."
+      },
+      {
+        "url": "https://images.pexels.com/photos/7366187/pexels-photo-7366187.jpeg",
+        "description": "Studio portrait of a senior man in a dark suit and patterned tie, conveying a serious demeanor."
+      }
+    ]
+  },
+  "components_instructions": {
+    "buttons": "Square edges (rounded-none). Primary button: bg-[#FF2800] text-white hover:bg-[#D12000]. Secondary: border border-white/20 hover:border-white text-white. Font: uppercase tracking-widest text-xs font-bold.",
+    "navigation": "Sticky top, crystal glass effect (backdrop-blur-2xl bg-[#050505]/80). Logo: 'FRIDAY' in Cabinet Grotesk Black. Right side: Primary CTA button. Must have links visible on desktop.",
+    "hero": "Full viewport height. Background image with dark gradient overlay (bg-black/40). Massive left-aligned typography. Red accent line above heading.",
+    "bento_grid": "For Features/Benefits. Mix of large spanning cards with images and smaller text-only cards. 1px borders, flat backgrounds. On hover, apply a subtle red drop-shadow or border color shift.",
+    "faq": "Minimalist accordion. No background, just top/bottom 1px borders per item. Plus icon that rotates to an X. Question text in Cabinet Grotesk text-xl.",
+    "footer": "Massive typography 'FRIDAY' filling the width (text-[15vw] leading-none text-white/5). Links in a tight grid. Dark grey text, white on hover."
+  },
+  "animations": "Use framer-motion for slow, premium reveal animations (y: 20, opacity: 0 -> 1 over 0.8s, ease: [0.16, 1, 0.3, 1]). Hover states on cards should have a long transition (duration-500) for a luxurious feel.",
+  "dependencies": "yarn add @phosphor-icons/react framer-motion",
+  "testing_attributes_required": true
+}
